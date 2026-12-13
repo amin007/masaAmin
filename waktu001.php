@@ -14,6 +14,7 @@
 
 <script language="javascript" type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
 <!-- src="js/jquery.thooClock.js
+nak semak waktu 24 jam dengan 12 jam
 13 - 1 / 14 - 2 / 15 - 3 / 16 - 4
 17 - 5 / 18 - 6 / 19 - 7 / 20 - 8
 21 - 9 / 22 - 10 / 23 - 11
