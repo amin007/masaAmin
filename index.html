@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demi Masa Amin</title>
+<link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet">
+<link rel="stylesheet" href="css/utama.css">
+</head>
+<body>
+
+<div id="penandaScreenshot" title="Mula screenshot"></div>
+<div class="container">
+	<div id="myclock"></div>
+</div>
+
+<script src="https://code.jquery.com/jquery-latest.min.js"></script>
+<script src="js/jquery.masaAmin.js"></script>
+<script>
+$(document).ready(function(){
+	//---------------------------------------------------------------------------------------------
+	/*nak semak waktu 24 jam dengan 12 jam
+	13 - 1 / 14 - 2 / 15 - 3 / 16 - 4
+	17 - 5 / 18 - 6 / 19 - 7 / 20 - 8
+	21 - 9 / 22 - 10 / 23 - 11*/
+	//---------------------------------------------------------------------------------------------
+	// Tetapan waktu
+	var fixedTime = null;
+
+	// null     = Waktu semasa komputer
+	// '17:50'   = Waktu pilihan sendiri (24 jam)
+
+	if (fixedTime === null) {
+		var now = new Date();
+		fixedTime = now.toTimeString().substring(0, 5);
+	}
+	//---------------------------------------------------------------------------------------------
+    var saizJam = 0.85;// Tetapan saiz jam
+	//---------------------------------------------------------------------------------------------
+	// Paparan jam
+	$('#myclock').thooClock({
+
+		size: Math.min(
+			$(window).width(),
+			$(window).height()
+		) * saizJam,
+
+		showNumerals: true,
+		fixedTime: fixedTime,
+
+		brandText: 'Amin Ledang',
+		brandText2: 'Malaysia'
+
+	});
+	//---------------------------------------------------------------------------------------------
+	// Penanda penjuru screenshot 1:1
+	var saizJamBaru = 0.88;// Tetapan saiz jam
+	function penandaScreenshot() {
+
+		var sisi = Math.min(
+			$(window).width(),
+			$(window).height()
+		) * saizJamBaru;
+
+		var kiri = ($(window).width() - sisi) / 2;
+		var atas = ($(window).height() - sisi) / 2;
+
+		$('#penandaScreenshot').css({
+			left: kiri + 'px',
+			top: atas + 'px'
+		});
+
+	}
+
+	penandaScreenshot();
+	//---------------------------------------------------------------------------------------------
+});
+</script>
+
+</body>
+</html>
