@@ -52,6 +52,16 @@ canvas{}
 	display:inline;
 }
 
+#penandaScreenshot {
+	position: fixed;
+	width: 8px;
+	height: 8px;
+	background: red;
+	border-radius: 50%;
+	z-index: 9999;
+	pointer-events: none;
+}
+
 .alarm{
 	display:none;
 	margin:10px 0px 0px 0px;
