@@ -1,3 +1,10 @@
+masaAmin
+========
+kita nak godek skrip js ini sebab paparan jam yang agak cantik dan semestri.
+
+kemaskini
+=========
+kita tambah masa untuk setkan pukul berapa ikut format js (format 24 jam: hh:mm)
 
 
 ## Deprecation warning
@@ -14,6 +21,8 @@ a jQuery analogue clock plugin with alarm function.
 ![thooClock](screenshot_thooclock.png?raw=true "thooClock")
 
 <a href="https://www.smart-sign.com/thooclock">visit the site</a>
+<a href="https://www.jqueryscript.net/time-clock/Customizable-Analog-Alarm-Clock-with-jQuery-Canvas-thooClock.html">visit the site too</a>
+
 
 Implementation
 --------------
